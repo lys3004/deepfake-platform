@@ -3,14 +3,11 @@ from fastapi.security import OAuth2PasswordBearer
 from jose import JWTError, jwt
 from sqlalchemy.orm import Session
 
+from app.core.config import ALGORITHM, SECRET_KEY
 from app.db.session import SessionLocal
 from app.models.user import User
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/auth/login")
-
-# ⚠️ Mettez la même valeur que dans votre auth.py
-SECRET_KEY = "votre_secret_key"
-ALGORITHM = "HS256"
 
 
 def get_db():

@@ -5,6 +5,9 @@ venv/
 venv*/
 .venv-local/
 .venv312/
+tfenv/
+ven/
+venv/
 __pycache__/
 *.py[cod]
 *.pyo
