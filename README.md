@@ -66,4 +66,4 @@ Les poids des modeles sont conserves dans le depot. Ils sont charges par les ser
 
 ## Licence
 
-Ajoutez une licence avant toute publication publique si vous souhaitez precisser les conditions de reutilisation du projet.
+Ce projet est distribue sous la [Licence MIT](LICENSE).
