@@ -66,4 +66,7 @@ Les poids des modeles sont conserves dans le depot. Ils sont charges par les ser
 
 ## Licence
 
-Ce projet est distribue sous la [Licence MIT](LICENSE).
+Ce projet est distribue sous une [licence personnalisee d'utilisation non commerciale](LICENSE).
+La copie, l'execution et l'utilisation personnelle ou academique sont autorisees.
+Toute vente, utilisation commerciale ou distribution sous un autre nom est interdite
+sans autorisation ecrite de lys3004.

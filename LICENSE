@@ -1,21 +1,37 @@
-MIT License
+Licence personnalisée d'utilisation non commerciale
 
 Copyright (c) 2026 lys3004
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Tous droits réservés, sauf les permissions expressément accordées ci-dessous.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Sous réserve du respect intégral des présentes conditions, toute personne
+peut consulter le code source, en copier une version, l'exécuter et l'utiliser
+à des fins personnelles, éducatives, académiques ou de recherche.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Toute redistribution doit :
+1. inclure intégralement cette licence ;
+2. conserver la mention de copyright et l'attribution à lys3004 ;
+3. préciser clairement les modifications apportées ;
+4. rester non commerciale.
+
+Il est interdit, sans autorisation écrite préalable de lys3004 :
+1. vendre le logiciel, une copie ou une version dérivée ;
+2. utiliser le logiciel ou une version dérivée pour fournir un produit ou
+   service commercial ;
+3. facturer l'accès, la redistribution, l'installation ou le support du
+   logiciel ;
+4. retirer, masquer ou remplacer la mention de copyright ;
+5. présenter le logiciel ou une version dérivée comme une oeuvre entièrement
+   originale ou comme étant la propriété exclusive d'une tierce personne ;
+6. accorder une sous-licence permettant les activités interdites ci-dessus.
+
+La modification du logiciel est autorisée uniquement à des fins personnelles,
+éducatives, académiques ou de recherche non commerciales. Toute distribution
+d'une version modifiée doit respecter les conditions de redistribution ci-dessus.
+
+Toute utilisation commerciale ou toute licence supplémentaire doit être
+convenue préalablement par écrit avec lys3004.
+
+LE LOGICIEL EST FOURNI "EN L'ÉTAT", SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU
+IMPLICITE. L'AUTEUR NE POURRA ÊTRE TENU RESPONSABLE D'AUCUN DOMMAGE RESULTANT
+DE SON UTILISATION.
