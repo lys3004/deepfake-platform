@@ -1,0 +1,45 @@
+# Python
+.venv/
+.venv*/
+venv/
+venv*/
+.venv-local/
+.venv312/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+*.local
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# IDE and operating system
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local databases and caches
+*.sqlite
+*.sqlite3
+*.db
+.cache/
+
+# Runtime uploads
+backend/uploads/
